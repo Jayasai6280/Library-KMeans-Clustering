@@ -1,0 +1,15 @@
+
+{
+    "data_file": "library_customers.csv",
+    "output_directory": "outputs",
+    "cluster_column": "Cluster",
+    "random_state": 42,
+    "max_clusters": 8,
+    "min_clusters": 2,
+    "features": [
+        "Age",
+        "Monthly_Visits",
+        "Books_Borrowed",
+        "Monthly_Spending"
+    ]
+}
