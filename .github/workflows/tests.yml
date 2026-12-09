@@ -1,13 +1,12 @@
-.github/workflows/tests.yml
-
-
 name: Library K-Means Automated Tests
 
-on:
+"on":
   push:
-    branches: [main]
+    branches:
+      - main
   pull_request:
-    branches: [main]
+    branches:
+      - main
 
 jobs:
   test:
